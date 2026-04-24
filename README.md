@@ -54,3 +54,6 @@ pytest test_basic.py --tracing=retain
 ## 学习资源
 - 官方文档：https://playwright.dev/python/
 - 录制工具：`playwright codegen`
+
+## 更新日志
+- 2026-04-24: 创建项目，添加基础和进阶测试示例
